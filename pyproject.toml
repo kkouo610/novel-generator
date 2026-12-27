@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "novel-generator"
+version = "0.1.0"
+description = "Persistent-memory long-form novel generator: outline first, chapter generation, structured story memory."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+novelgen = "novelgen.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["novelgen*"]

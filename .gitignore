@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.egg-info/
+dist/
+build/
+# Generated novels are user data; keep them out of the tool repo by default.
+my-novel/
+novel/
+exports/
